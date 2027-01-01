@@ -31,12 +31,15 @@ The setup program is not signed, so Windows shows a warning when you start it. C
 | No start without the Windows feature "DirectPlay" ("ordinal 4 not found") | DirectPlay is loaded only when a DirectPlay connection is used |
 | Sporadic crashes while loading a level or closing the game | Reference counts in the music libraries made safe for several cores |
 | VSync switch without effect, fog switch lost after the first level | Two renderer fixes |
+| Full-screen color tint drawn with two undefined values | The values are set |
+| Distant characters are simplified | Full detail at any distance (can be turned off) |
 
 ## What you get
 
 - The fixed game programs, built from your own files
 - dgVoodoo 2.87.8 by Dege ([dege.freeweb.hu/dgVoodoo2](https://dege.freeweb.hu/dgVoodoo2/)): its two libraries `DDraw.dll` and `D3DImm.dll`, unmodified, with a settings file for this game. Some virus scanners report them by mistake
 - A launcher with all settings for display, graphics, audio and controls, a safe mode and a support page
+- Optional 2×2 supersampling for capable graphics cards
 - Optional: a Cheats & Gameplay module with an in-game menu (F10). It is off until you turn it on, and it does nothing in multiplayer
 
 ## State of testing
